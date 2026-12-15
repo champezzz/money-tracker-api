@@ -44,7 +44,8 @@ money-tracker-api/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.comchampezzz/money-tracker-api.git
+git clone https://github.com/champezzz/money-tracker-api.git
+
    cd money-tracker-api
    ```
 
