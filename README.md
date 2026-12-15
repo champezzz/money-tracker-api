@@ -44,7 +44,7 @@ money-tracker-api/
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/champezzz/money-tracker-api.git](https://github.com/champezzz/money-tracker-api.git)
+   git clone https://github.comchampezzz/money-tracker-api.git
    cd money-tracker-api
    ```
 
@@ -90,7 +90,7 @@ python app.py
 The API runs on:
 
 ```
-[http://127.0.0.1:5555](http://127.0.0.1:5555)
+http://127.0.0.1:5555
 ```
 
 ## API Endpoints
